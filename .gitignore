@@ -36,3 +36,17 @@ id_rsa*
 kubeconfig
 *.kubeconfig
 kube.config
+
+# AI assistants (local tooling, never committed)
+.claude/
+.agents/
+.agent/
+.agentskills/
+.skills/
+.cursor/
+.codex/
+.gemini/
+.antigravity/
+.windsurf/
+.aider*
+skills-lock.json
